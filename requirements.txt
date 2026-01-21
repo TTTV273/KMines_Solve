@@ -1,0 +1,18 @@
+# KMines Solver Dependencies
+
+# Image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Screenshot capture
+pyscreenshot>=3.1
+
+# Mouse/keyboard automation
+pyautogui>=0.9.53
+
+# X11 interaction (for window management)
+python-xlib>=0.33
+
+# Optional: for advanced probability calculations
+scipy>=1.11.0
